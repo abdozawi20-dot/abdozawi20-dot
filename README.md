@@ -1,6 +1,6 @@
 <!-- ====== Animated header ====== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Abdalrhman&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%26%20Mobile%20Developer&descAlignY=60&descSize=20" width="100%" alt="Header"/>
+  <img src="./assets/header.svg" width="100%" alt="Abdalrhman - Full-Stack & Mobile Developer"/>
 </p>
 
 <!-- ====== Typing animation ====== -->
@@ -97,5 +97,5 @@
 
 <!-- ====== Animated footer ====== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer&animation=twinkling" width="100%" alt="Footer"/>
+  <img src="./assets/footer.svg" width="100%" alt="Thanks for visiting"/>
 </p>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2027"/>
+      <stop offset="50%" stop-color="#203a43"/>
+      <stop offset="100%" stop-color="#2c5364"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#36BCF7"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .title { font: 700 72px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: url(#txt);
+             animation: fadeUp 1.2s ease-out 0.2s backwards; }
+    .sub   { font: 500 26px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #cfe8f5;
+             animation: fadeUp 1.2s ease-out 0.8s backwards; letter-spacing: 2px; }
+    .w1 { animation: wave 8s ease-in-out infinite alternate; }
+    .w2 { animation: wave 6s ease-in-out infinite alternate-reverse; }
+    .dot { animation: twinkle 3s ease-in-out infinite; }
+    .dot:nth-child(2n) { animation-delay: 1s; }
+    .dot:nth-child(3n) { animation-delay: 2s; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes wave { from { transform: translateX(0); } to { transform: translateX(-120px); } }
+    @keyframes twinkle { 0%,100% { opacity: .15; } 50% { opacity: .9; } }
+  </style>
+
+  <rect width="1200" height="260" fill="url(#bg)"/>
+
+  <g fill="#36BCF7">
+    <circle class="dot" cx="90"  cy="50"  r="2.5"/>
+    <circle class="dot" cx="230" cy="110" r="2"/>
+    <circle class="dot" cx="380" cy="40"  r="3"/>
+    <circle class="dot" cx="840" cy="60"  r="2.5"/>
+    <circle class="dot" cx="980" cy="120" r="2"/>
+    <circle class="dot" cx="1110" cy="45" r="3"/>
+    <circle class="dot" cx="1050" cy="190" r="2"/>
+    <circle class="dot" cx="150" cy="180" r="2"/>
+  </g>
+
+  <path class="w1" fill="#36BCF7" fill-opacity="0.12"
+        d="M0 210 Q 150 170 300 210 T 600 210 T 900 210 T 1200 210 T 1500 210 V260 H0 Z"/>
+  <path class="w2" fill="#ffffff" fill-opacity="0.06"
+        d="M0 225 Q 150 195 300 225 T 600 225 T 900 225 T 1200 225 T 1500 225 V260 H0 Z"/>
+
+  <text class="title" x="600" y="125" text-anchor="middle">Abdalrhman</text>
+  <text class="sub" x="600" y="175" text-anchor="middle">FULL-STACK &amp; MOBILE DEVELOPER</text>
+</svg>
