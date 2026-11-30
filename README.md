@@ -21,11 +21,11 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Software engineering student at **Libyan International University**
-- 🩸 Building **LY Nabda**, a blood-donation emergency coordination platform (my capstone)
+- 🎓 Graduate of **Libyan International University** (Software Engineering)
+- 🩸 Built **LY Nabda**, a blood-donation emergency coordination platform, as my graduation project
 - 🔗 I like building **connected systems** end to end: mobile app → API → admin dashboard
-- 🌱 Currently sharpening my skills in **Flutter, Laravel and Vue 3**
-- 💼 Open to **internships and junior developer roles**
+- 🌱 Always improving my skills in **Flutter, Laravel and Vue 3**
+- 💼 Open to **full-time and freelance developer roles**
 - 📫 Reach me at **abdozawi20@gmail.com**
 
 ---
