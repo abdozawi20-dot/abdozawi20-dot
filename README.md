@@ -46,6 +46,31 @@
 
 ## 🚀 Featured Projects
 
+<!-- IMES website -->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://imes-website-xijb.netlify.app"><img src="./assets/imes-preview.jpg" width="100%" alt="IMES Benghazi school website"/></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏫 <a href="https://imes-website-xijb.netlify.app">Al Manarah International School website</a></h3>
+      <p>New website for International Manarah Euesperides School (IMES), Benghazi.</p>
+      <ul>
+        <li>🌐 <b>English and Arabic</b> with full right-to-left layout</li>
+        <li>🧊 <b>3D school crest</b> in Three.js, parallax depth and 3D cards</li>
+        <li>📱 Responsive and accessible, respects reduced motion</li>
+        <li>📝 Admissions enquiry sent by WhatsApp or email</li>
+      </ul>
+      <a href="https://imes-website-xijb.netlify.app"><img src="https://img.shields.io/badge/Live_site-Visit-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Visit the live site"/></a>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white"/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white"/>
+    </td>
+  </tr>
+</table>
+
 <table>
   <tr>
     <td width="50%" valign="top">
